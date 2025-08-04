@@ -1,0 +1,38 @@
+# Node dependencies
+node_modules
+
+# System files
+.DS_Store
+*.log
+
+# Git and VCS
+.git
+.gitignore
+
+# Build outputs
+build
+dist
+*.apk
+*.aab
+
+# IDE settings
+.vscode
+.idea
+
+# Test files
+__tests__/
+*.spec.js
+*.test.js
+coverage/
+
+# Android/iOS native folders if using Expo managed workflow
+android/
+ios/
+
+# OS/Temp files
+*.tmp
+*.swp
+.env.local
+.env.development
+.env.production
+

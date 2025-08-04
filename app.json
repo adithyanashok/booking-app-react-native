@@ -1,0 +1,109 @@
+{
+  "expo": {
+    "name": "MySalon",
+    "slug": "my-salon",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "scheme": "MySalon",
+    "splash": {
+      "backgroundColor": "#1b1616",
+      "image": "./assets/images/salon-logo.png",
+      "dark": {
+        "backgroundColor": "#1b1616",
+        "image": "./assets/images/salon-logo.png"
+      },
+      "imageWidth": 500
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/salon-logo.png",
+        "backgroundColor": "#1b1616"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.adithyanashokpv.mysalon",
+      "googleServicesFile": "./google-services.json"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow $(PRODUCT_NAME) to access your camera",
+          "microphonePermission": "Allow $(PRODUCT_NAME) to access your microphone"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "The app accesses your photos to let you share them.",
+          "cameraPermission": "The app accesses your camera to let you take photos."
+        }
+      ],
+      "expo-router",
+      [
+        "expo-font",
+        {
+          "fonts": [
+            "./assets/fonts/ItalianaRegular.ttf",
+            "./assets/fonts/Fredoka.ttf",
+            "./assets/fonts/ConcertOne.ttf"
+          ],
+          "android": {
+            "fonts": [
+              {
+                "fontFamily": "Italiana",
+                "fontDefinitions": [
+                  {
+                    "path": "./assets/fonts/ItalianaRegular.ttf",
+                    "weight": 400
+                  }
+                ]
+              },
+              {
+                "fontFamily": "TitanOne",
+                "fontDefinitions": [
+                  {
+                    "path": "./assets/fonts/TitanOne.ttf",
+                    "weight": 400
+                  }
+                ]
+              },
+              {
+                "fontFamily": "Fredoka",
+                "fontDefinitions": [
+                  {
+                    "path": "./assets/fonts/Fredoka.ttf",
+                    "weight": 500
+                  }
+                ]
+              },
+              {
+                "fontFamily": "Poppins",
+                "fontDefinitions": [
+                  {
+                    "path": "./assets/fonts/PoppinsExtraLight.ttf",
+                    "weight": 400
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "e9f61161-f5d1-4872-b44f-9164d9dc19a4"
+      }
+    }
+  }
+}
