@@ -1,23 +1,22 @@
+import AntDesign from "@expo/vector-icons/AntDesign";
+import Feather from "@expo/vector-icons/Feather";
+import FontAwesome6 from "@expo/vector-icons/FontAwesome6";
 import {
   CameraMode,
   CameraType,
   CameraView,
   useCameraPermissions,
 } from "expo-camera";
+import { Image } from "expo-image";
 import { useEffect, useRef, useState } from "react";
 import {
-  Button,
   Pressable,
   StyleSheet,
   Text,
   TouchableOpacity,
   View,
 } from "react-native";
-import { Image } from "expo-image";
-import AntDesign from "@expo/vector-icons/AntDesign";
-import Feather from "@expo/vector-icons/Feather";
-import FontAwesome6 from "@expo/vector-icons/FontAwesome6";
-import AppColor from "@/constants/Colors";
+import AppColor from "../../../../constants/Colors";
 
 export default function Camera() {
   const [permission, requestPermission] = useCameraPermissions();

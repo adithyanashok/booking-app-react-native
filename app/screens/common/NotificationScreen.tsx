@@ -1,18 +1,18 @@
-import {
-  View,
-  Text,
-  StyleSheet,
-  FlatList,
-  Dimensions,
-  ToastAndroid,
-} from "react-native";
-import React, { useEffect, useState } from "react";
-import GlobalLayout from "@/components/GlobalLayout";
-import { SafeAreaView } from "react-native-safe-area-context";
-import { getNotification } from "@/api/notificationService";
-import { NotificationType } from "@/types/NotificationType";
-import dayjs from "dayjs";
 import AppColor from "@/constants/Colors";
+import dayjs from "dayjs";
+import React, { useEffect, useState } from "react";
+import {
+  Dimensions,
+  FlatList,
+  StyleSheet,
+  Text,
+  ToastAndroid,
+  View,
+} from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
+import { getNotification } from "../../../api/notificationService";
+import GlobalLayout from "../../../components/GlobalLayout";
+import { NotificationType } from "../../../types/NotificationType";
 const NotificationScreen = () => {
   const [notifications, setNotifications] = useState<NotificationType[]>([]);
   const screenWidth = Dimensions.get("window").width;

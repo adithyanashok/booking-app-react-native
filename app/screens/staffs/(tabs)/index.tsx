@@ -1,28 +1,17 @@
-import { useAuth } from "@/lib/auth-context";
 import Ionicons from "@expo/vector-icons/Ionicons";
-import { useRouter } from "expo-router";
 import { useEffect, useState } from "react";
-import {
-  FlatList,
-  Pressable,
-  ScrollView,
-  StyleSheet,
-  Text,
-  ToastAndroid,
-  View,
-} from "react-native";
+import { FlatList, StyleSheet, Text, ToastAndroid, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import GlobalLayout from "../../../../components/GlobalLayout";
 import {
   completeAppointment,
   getAppointmentByStaff,
-  updateAppointmentStatus,
-} from "@/api/bookingApi";
-import { BookingType } from "@/types/BookingType";
-import BookingCard from "@/components/BookingCard";
-import BookingConfirmModal from "@/components/BookingConfirmPopup";
-import BookingDetailsModal from "@/components/BookingDetailsPopu";
-import Loader from "@/components/Loader";
+} from "../../../../api/bookingApi";
+import BookingCard from "../../../../components/BookingCard";
+import GlobalLayout from "../../../../components/GlobalLayout";
+import { useAuth } from "../../../../lib/auth-context";
+import { BookingType } from "../../../../types/BookingType";
+
+import Loader from "../../../../components/Loader";
 type Service = {
   _id: string;
   amount: number;

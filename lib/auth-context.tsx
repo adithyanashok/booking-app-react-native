@@ -1,15 +1,14 @@
 // lib/auth-context.tsx
-import api from "@/api/api";
-import * as Notifications from "expo-notifications";
+import AsyncStorage from "@react-native-async-storage/async-storage";
+import { router } from "expo-router";
+import React, { createContext, useContext, useEffect, useState } from "react";
+import api from "../api/api";
 import {
   LOGOUT_URL,
   SIGNIN_URL,
   SIGNUP_URL,
   UPDATE_USER,
-} from "@/constants/Apis";
-import AsyncStorage from "@react-native-async-storage/async-storage";
-import { router } from "expo-router";
-import React, { createContext, useContext, useEffect, useState } from "react";
+} from "../constants/Apis";
 type User = {
   id: string;
   name: string;
@@ -73,11 +72,11 @@ export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
     password: string
   ) => {
     try {
-      const token = (await Notifications.getDevicePushTokenAsync()).data;
+      // const token = (await Notifications.getDevicePushTokenAsync()).data;
 
       const res = await api.post(
         SIGNUP_URL,
-        { username, email, phone, password, fcmToken: token },
+        { username, email, phone, password, fcmToken: "token" },
         { withCredentials: true }
       );
 
@@ -98,12 +97,13 @@ export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
 
   const signIn = async (email: string, password: string) => {
     try {
-      const token = (await Notifications.getDevicePushTokenAsync()).data;
+      // const token = (await Notifications.getDevicePushTokenAsync()).data;
       const res = await api.post(
         SIGNIN_URL,
-        { email, password, fcmToken: token },
+        { email, password, fcmToken: "token" },
         { withCredentials: true }
       );
+      console.log(res);
 
       const { user } = res.data;
 
@@ -124,6 +124,7 @@ export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
   const logout = async () => {
     try {
       const res = await api.post(LOGOUT_URL, { withCredentials: true });
+      console.log("LOGOUT ", res);
 
       const { success } = res.data;
       if (success === true) {

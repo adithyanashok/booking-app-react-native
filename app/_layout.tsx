@@ -1,15 +1,13 @@
-import GlobalLayout from "@/components/GlobalLayout";
-import { AuthProvider } from "@/lib/auth-context";
-import { registerForPushNotificationsAsync } from "@/util/registerPushNotifications";
 import { useFonts } from "expo-font";
+import * as Notifications from "expo-notifications";
 import { Slot, SplashScreen } from "expo-router";
 import { useEffect } from "react";
-import * as Notifications from "expo-notifications";
-// Prevent splash screen from auto-hiding before app is ready
+import GlobalLayout from "../components/GlobalLayout";
+import { AuthProvider } from "../lib/auth-context";
+import { registerForPushNotificationsAsync } from "../util/registerPushNotifications";
 SplashScreen.preventAutoHideAsync();
 
 export default function RootLayout() {
-  // Load custom fonts
   const [fontsLoaded, fontError] = useFonts({
     Italiana: require("../assets/fonts/ItalianaRegular.ttf"),
     TitanOne: require("../assets/fonts/TitanOne.ttf"),

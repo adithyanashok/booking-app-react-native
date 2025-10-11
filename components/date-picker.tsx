@@ -1,8 +1,8 @@
-import AppColor from "@/constants/Colors";
-import { DateTimeType } from "@/types/date-time-type";
 import dayjs from "dayjs";
 import { useEffect, useState } from "react";
 import { FlatList, StyleSheet, Text, TouchableOpacity } from "react-native";
+import AppColor from "../constants/Colors";
+import { DateTimeType } from "../types/date-time-type";
 
 interface DateRowPickerProps {
   onSelect: (dateTime: string) => void;

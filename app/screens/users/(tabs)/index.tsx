@@ -1,5 +1,3 @@
-import { getServices } from "@/api/serviceApi";
-import { useAuth } from "@/lib/auth-context";
 import Ionicons from "@expo/vector-icons/Ionicons";
 import { useRouter } from "expo-router";
 import { useEffect, useState } from "react";
@@ -12,9 +10,11 @@ import {
   View,
 } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
+import { getServices } from "../../../../api/serviceApi";
 import GlobalLayout from "../../../../components/GlobalLayout";
+import Loader from "../../../../components/Loader";
 import ServiceCard from "../../../../components/service-card";
-import Loader from "@/components/Loader";
+import { useAuth } from "../../../../lib/auth-context";
 type Service = {
   _id: string;
   amount: number;

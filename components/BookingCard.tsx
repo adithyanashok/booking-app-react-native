@@ -1,8 +1,8 @@
-import AppColor from "@/constants/Colors";
-import { useAuth } from "@/lib/auth-context";
-import { BookingType } from "@/types/BookingType";
 import dayjs from "dayjs";
 import { StyleSheet, Text, TouchableOpacity, View } from "react-native";
+import AppColor from "../constants/Colors";
+import { useAuth } from "../lib/auth-context";
+import { BookingType } from "../types/BookingType";
 interface Props {
   booking: BookingType;
   onReschedule?: (bookingId: string, service: string) => void;

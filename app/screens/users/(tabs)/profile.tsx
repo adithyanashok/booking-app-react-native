@@ -1,9 +1,9 @@
-import AppColor from "@/constants/Colors";
-import { useAuth } from "@/lib/auth-context";
 import AntDesign from "@expo/vector-icons/AntDesign";
-import { router, useNavigation } from "expo-router";
 import * as ImagePicker from "expo-image-picker";
+import { router } from "expo-router";
 import React, { useState } from "react";
+import AppColor from "../../../../constants/Colors";
+import { useAuth } from "../../../../lib/auth-context";
 
 import {
   Image,
@@ -17,8 +17,8 @@ import {
 } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import GlobalLayout from "../../../../components/GlobalLayout";
-import { authStyles } from "@/constants/AuthStyle";
-import ProfileImagePopup from "@/components/ProfileImagePopup";
+import ProfileImagePopup from "../../../../components/ProfileImagePopup";
+import { authStyles } from "../../../../constants/AuthStyle";
 const ProfileScreen = () => {
   const { logout, user, updateUser } = useAuth();
   const [showTextField, setShowTextField] = useState<boolean>(false);

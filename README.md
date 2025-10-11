@@ -1,50 +1,83 @@
-# Welcome to your Expo app 👋
+# Appointment Booking Application Using React Native & Express Js 👋
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A full-stack appointment booking system for salons, built with **React Native**, **Express.js**, and **MongoDB**.  
+It helps salons manage clients, staff, and bookings — all in one place.
 
-## Get started
+![App Screenshot](./assets/app_images/app_screenshot.png)
 
-1. Install dependencies
+## ✨ Core Features
 
-   ```bash
-   npm install
-   ```
+- **User Accounts** – Secure signup & login system using hashed passwords
+- **Service Selection** – Choose from available salon services
+- **Smart Slot Booking** – Check real-time availability and book instantly
+- **Staff Assignment** – Let users pick their preferred stylist or staff member
+- **Rescheduling** – Users can modify existing appointments with ease
+- **Session Cookies** – Seamless authentication and persistent sessions
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## 🔔 Smart Push Notifications (FCM)
 
-In the output, you'll find options to open the app in a
+Real-time booking updates for users and staff — confirmations, reminders, and cancellations sent instantly via Firebase Cloud Messaging.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 🧑‍💼 Admin
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+**Add & Manage Staff** – Create, update, or remove staff profiles
 
-## Get a fresh project
+**View All Appointments** – Centralized control of user bookings
 
-When you're ready, run:
+**Access Control** – Admins have full access over system operations
 
-```bash
-npm run reset-project
-```
+## 🔐 Security
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+**Bcrypt** – Password hashing for secure authentication
 
-## Learn more
+**Session Cookies** – Ensures authenticated, persistent user sessions
 
-To learn more about developing your project with Expo, look at the following resources:
+**Role-Based Access** – User vs. Admin privilege separation
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## 🧰 Tech Stack
 
-## Join the community
+| Layer              | Technology                       |
+| ------------------ | -------------------------------- |
+| Frontend           | React Native                     |
+| Backend            | Node.js + Express.js             |
+| Database           | MongoDB                          |
+| Push Notifications | Firebase Cloud Messaging (FCM)   |
+| Authentication     | Cookie-based session with bcrypt |
 
-Join our community of developers creating universal apps.
+## 🧑‍💻 Development Tools
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+**Postman** – API testing
+
+**Mongoose** – ODM for MongoDB
+
+**Expo** – Streamlined React Native development workflow
+
+## ⚙️ Setup Instructions
+
+**Clone the repository**
+
+git clone https://github.com/adithyanashok/booking-app-react-native
+
+Mobile App Setup
+cd booking-app-react-native
+npm install
+npx expo start
+
+Backend Setup
+git clone https://github.com/adithyanashok/booking-app-backend
+
+cd booking-app-backend
+
+npm install
+npm start
+
+Create .env file
+PORT=your-port
+
+JWT_SEC=your-jwt-secret
+
+SESSION_SEC=your-session-secret
+
+MONGO_URL=your-mongo-url

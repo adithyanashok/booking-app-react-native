@@ -1,11 +1,7 @@
-import { getAvailableDateTime } from "@/api/serviceApi";
-import { DateTimeType, TimeSlots } from "@/types/date-time-type";
 import dayjs from "dayjs";
 import { router, useLocalSearchParams } from "expo-router";
 import React, { useCallback, useEffect, useState } from "react";
 import {
-  ActivityIndicator,
-  ActivityIndicatorComponent,
   StyleSheet,
   Text,
   ToastAndroid,
@@ -13,11 +9,13 @@ import {
   View,
 } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
+import { getAvailableDateTime } from "../../../../api/serviceApi";
+import { DateTimeType, TimeSlots } from "../../../../types/date-time-type";
 
-import GlobalLayout from "@/components/GlobalLayout";
-import GridViewExample from "@/components/date-list";
-import DateRowPicker from "@/components/date-picker";
-import Loader from "@/components/Loader";
+import GridViewExample from "../../../../components/date-list";
+import DateRowPicker from "../../../../components/date-picker";
+import GlobalLayout from "../../../../components/GlobalLayout";
+import Loader from "../../../../components/Loader";
 
 const BookingScreen = () => {
   const { serviceId, bookingId } = useLocalSearchParams();

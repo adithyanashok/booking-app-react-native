@@ -1,6 +1,6 @@
-import AppColor from "@/constants/Colors";
 import React from "react";
 import { Modal, Pressable, StyleSheet, Text, View } from "react-native";
+import AppColor from "../constants/Colors";
 import Loader from "./Loader";
 
 interface Props {

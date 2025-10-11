@@ -1,10 +1,10 @@
-import AppColor from "@/constants/Colors";
-import { useAuth } from "@/lib/auth-context";
 import AntDesign from "@expo/vector-icons/AntDesign";
 import React from "react";
 import { StyleSheet, Text, ToastAndroid, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import GlobalLayout from "../../../../components/GlobalLayout";
+import AppColor from "../../../../constants/Colors";
+import { useAuth } from "../../../../lib/auth-context";
 const ProfileScreen = () => {
   const { logout, user } = useAuth();
   const handleLogout = async () => {

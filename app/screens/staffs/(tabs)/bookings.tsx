@@ -1,11 +1,10 @@
-import { completeAppointment, getAppointmentByStaff } from "@/api/bookingApi";
-import BookingCard from "@/components/BookingCard";
-import GlobalLayout from "@/components/GlobalLayout";
 import { BookingType } from "@/types/BookingType";
-import { Ionicons } from "@expo/vector-icons";
 import React, { useEffect, useState } from "react";
 import { FlatList, StyleSheet, Text, ToastAndroid, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
+import { getAppointmentByStaff } from "../../../../api/bookingApi";
+import BookingCard from "../../../../components/BookingCard";
+import GlobalLayout from "../../../../components/GlobalLayout";
 
 const Bookings = () => {
   const [appointments, setAppointments] = useState<BookingType[]>([]);

@@ -1,5 +1,3 @@
-import AppColor from "@/constants/Colors";
-import { StaffType } from "@/types/StaffType";
 import React, { useState } from "react";
 import {
   FlatList,
@@ -9,6 +7,8 @@ import {
   TouchableOpacity,
   View,
 } from "react-native";
+import AppColor from "../constants/Colors";
+import { StaffType } from "../types/StaffType";
 interface ParamsType {
   staffs: StaffType[];
   onSelect: (selectedStaff: StaffType) => void;

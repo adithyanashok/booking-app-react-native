@@ -1,8 +1,3 @@
-import {
-  cancelAppointment,
-  completeAppointment,
-  getAppointment,
-} from "@/api/bookingApi";
 import BookingCard from "@/components/BookingCard";
 import AppColor from "@/constants/Colors";
 import { BookingType } from "@/types/BookingType";
@@ -17,6 +12,10 @@ import {
   ToastAndroid,
   View,
 } from "react-native";
+import {
+  cancelAppointment,
+  getAppointment,
+} from "../../../../../api/bookingApi";
 
 const UpcomingBooking = () => {
   const tabName = useNavigationState((state) => {

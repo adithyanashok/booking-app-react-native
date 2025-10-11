@@ -1,11 +1,8 @@
 // SignUpScreen.tsx
 
-import { authStyles } from "@/constants/AuthStyle";
-import { useAuth } from "@/lib/auth-context";
 import { router } from "expo-router";
 import React, { useState } from "react";
 import {
-  Alert,
   ImageBackground,
   Text,
   TextInput,
@@ -13,6 +10,8 @@ import {
   TouchableOpacity,
   View,
 } from "react-native";
+import { authStyles } from "../../../constants/AuthStyle";
+import { useAuth } from "../../../lib/auth-context";
 
 export default function SignInScreen() {
   const { signIn } = useAuth();
@@ -68,7 +67,7 @@ export default function SignInScreen() {
         <View>
           <Text
             style={authStyles.navigationLink}
-            onPress={() => router.replace("/screens/auth/SignIn")}
+            onPress={() => router.replace("/screens/auth/SignUp")}
           >
             Already have an account? Sign In
           </Text>

@@ -1,9 +1,6 @@
-import { authStyles } from "@/constants/AuthStyle";
-import { useAuth } from "@/lib/auth-context";
 import { router } from "expo-router";
 import React, { useState } from "react";
 import {
-  Alert,
   ImageBackground,
   Keyboard,
   KeyboardAvoidingView,
@@ -16,6 +13,8 @@ import {
   TouchableWithoutFeedback,
   View,
 } from "react-native";
+import { authStyles } from "../../../constants/AuthStyle";
+import { useAuth } from "../../../lib/auth-context";
 
 export default function SignUpScreen() {
   const { signUp } = useAuth();

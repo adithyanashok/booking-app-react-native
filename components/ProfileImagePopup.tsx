@@ -1,15 +1,15 @@
-import {
-  View,
-  Text,
-  StyleSheet,
-  Pressable,
-  Modal,
-  TouchableWithoutFeedback,
-} from "react-native";
-import React from "react";
-import AppColor from "@/constants/Colors";
 import Entypo from "@expo/vector-icons/Entypo";
 import FontAwesome from "@expo/vector-icons/FontAwesome";
+import React from "react";
+import {
+  Modal,
+  Pressable,
+  StyleSheet,
+  Text,
+  TouchableWithoutFeedback,
+  View,
+} from "react-native";
+import AppColor from "../constants/Colors";
 interface Props {
   visible: boolean;
   camera: () => void;

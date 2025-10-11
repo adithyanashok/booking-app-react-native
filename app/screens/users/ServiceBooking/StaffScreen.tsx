@@ -1,12 +1,3 @@
-import { bookAppointment } from "@/api/bookingApi";
-import { getStaff } from "@/api/staffApi";
-import BookingConfirmModal from "@/components/BookingConfirmPopup";
-import GlobalLayout from "@/components/GlobalLayout";
-import Loader from "@/components/Loader";
-import StaffList from "@/components/staff-list";
-import AppColor from "@/constants/Colors";
-import { StaffType } from "@/types/StaffType";
-import { CommonActions } from "@react-navigation/native";
 import { router, useNavigation } from "expo-router";
 import { useSearchParams } from "expo-router/build/hooks";
 import React, { useCallback, useEffect, useMemo, useState } from "react";
@@ -18,6 +9,14 @@ import {
   View,
 } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
+import { bookAppointment } from "../../../../api/bookingApi";
+import { getStaff } from "../../../../api/staffApi";
+import BookingConfirmModal from "../../../../components/BookingConfirmPopup";
+import GlobalLayout from "../../../../components/GlobalLayout";
+import Loader from "../../../../components/Loader";
+import StaffList from "../../../../components/staff-list";
+import AppColor from "../../../../constants/Colors";
+import { StaffType } from "../../../../types/StaffType";
 
 const StaffScreen = () => {
   const params = useSearchParams();
